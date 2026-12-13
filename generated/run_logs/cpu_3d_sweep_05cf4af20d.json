@@ -1,0 +1,27 @@
+{
+  "run_key": "05cf4af20d27387f4034c9ea6f8c938a872fb6d21df60a9677bde58b255c7eaa",
+  "case_id": "cpu_3d_sweep",
+  "params": {
+    "backend": "CPU-SciPy-LAPACK",
+    "n_spectral": 24,
+    "n_sliver": 56
+  },
+  "metrics": {
+    "wall_s": 15.67,
+    "max_complex_res": 0.0,
+    "leak_div_min": 0.0,
+    "leak_div_max": 0.0,
+    "leak_uns_min": 0.00874086605982035,
+    "leak_uns_max": 0.10997162355318167,
+    "fine_p2_eig0": 42.93897773224498,
+    "fine_p2_ref0": 42.8368246575059,
+    "fine_p2_err0_pct": 0.23847023105896592,
+    "p2_sliv_raw": 1.3026356234459088e+32,
+    "p2_sliv_g01": 14231.492816192098,
+    "p2_sliv_g1": 56863.18905154557,
+    "p2_sliv_eig0": 42.92582441639742,
+    "p2_sliv_err0_pct": 0.20776460347633002,
+    "p1_sliv_raw": 1.7189943194184534e+19,
+    "p1_sliv_g1": 102.90371371761245
+  }
+}

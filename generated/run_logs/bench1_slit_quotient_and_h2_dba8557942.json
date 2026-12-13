@@ -1,0 +1,14 @@
+{
+  "run_key": "dba8557942be8ee2254660f7fd1fbb17d63a01d5ed630f76d87cc845f8b31710",
+  "case_id": "bench1_slit_quotient_and_h2",
+  "params": {
+    "cases": 17,
+    "p_max": 3
+  },
+  "metrics": {
+    "max_iota_comm": 0.0,
+    "max_dq_res": 2.0117855201559258e-15,
+    "h2_good_b1_p1": 0,
+    "h2_good_b1_p2": 0
+  }
+}

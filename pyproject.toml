@@ -1,0 +1,13 @@
+[project]
+name = "dthb-hcurl-maxwell"
+version = "0.1.0"
+description = "H(curl) Diversified Isogeometric Exterior Calculus and Spurious-Mode-Free Maxwell Eigenproblems"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11,<1.17",
+    "sympy>=1.12",
+    "matplotlib>=3.8",
+]

@@ -1,0 +1,1162 @@
+{
+  "slit_quotient_2d": [
+    {
+      "label": "4x2 slit [0.5,3.5] m=2<p=3 (tip merge)",
+      "p": 3,
+      "vg_dim": [
+        35,
+        58,
+        24
+      ],
+      "vg_betti": [
+        1,
+        0,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        0,
+        0,
+        0
+      ],
+      "q_betti": [
+        0,
+        0,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 0.0
+    },
+    {
+      "label": "8x2 internal slit [1.5,5.5]",
+      "p": 1,
+      "vg_dim": [
+        29,
+        45,
+        16
+      ],
+      "vg_betti": [
+        1,
+        1,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        2,
+        3,
+        0
+      ],
+      "q_betti": [
+        0,
+        1,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 0.0
+    },
+    {
+      "label": "8x2 internal slit [1.5,5.5]",
+      "p": 2,
+      "vg_dim": [
+        42,
+        71,
+        29
+      ],
+      "vg_betti": [
+        1,
+        1,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        2,
+        5,
+        2
+      ],
+      "q_betti": [
+        0,
+        1,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 2.5063086242065157e-16
+    },
+    {
+      "label": "8x2 internal slit [1.5,5.5]",
+      "p": 3,
+      "vg_dim": [
+        55,
+        97,
+        42
+      ],
+      "vg_betti": [
+        1,
+        1,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        0,
+        3,
+        2
+      ],
+      "q_betti": [
+        0,
+        1,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 0.0
+    },
+    {
+      "label": "10x2 internal slit [1.5,8.5]",
+      "p": 3,
+      "vg_dim": [
+        74,
+        130,
+        56
+      ],
+      "vg_betti": [
+        1,
+        1,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        9,
+        18,
+        8
+      ],
+      "q_betti": [
+        0,
+        1,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 7.874821340520976e-16
+    },
+    {
+      "label": "6x2 boundary partial baffle [0,3.5]",
+      "p": 1,
+      "vg_dim": [
+        24,
+        35,
+        12
+      ],
+      "vg_betti": [
+        1,
+        0,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        3,
+        3,
+        0
+      ],
+      "q_betti": [
+        0,
+        0,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 0.0
+    },
+    {
+      "label": "6x2 boundary partial baffle [0,3.5]",
+      "p": 2,
+      "vg_dim": [
+        38,
+        61,
+        24
+      ],
+      "vg_betti": [
+        1,
+        0,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        6,
+        9,
+        3
+      ],
+      "q_betti": [
+        0,
+        0,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 7.167718684100286e-16
+    },
+    {
+      "label": "6x2 boundary partial baffle [0,3.5]",
+      "p": 3,
+      "vg_dim": [
+        54,
+        91,
+        38
+      ],
+      "vg_betti": [
+        1,
+        0,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        9,
+        15,
+        6
+      ],
+      "q_betti": [
+        0,
+        0,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 2.0117855201559258e-15
+    },
+    {
+      "label": "6x2 full separating baffle (b0=2)",
+      "p": 2,
+      "vg_dim": [
+        48,
+        74,
+        28
+      ],
+      "vg_betti": [
+        2,
+        0,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        16,
+        22,
+        7
+      ],
+      "q_betti": [
+        1,
+        0,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 6.291215287485178e-16
+    },
+    {
+      "label": "8x8 tilted 45-deg internal slit",
+      "p": 1,
+      "vg_dim": [
+        92,
+        160,
+        68
+      ],
+      "vg_betti": [
+        1,
+        1,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        11,
+        16,
+        4
+      ],
+      "q_betti": [
+        0,
+        1,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 5.473438115005638e-16
+    },
+    {
+      "label": "8x8 tilted 45-deg internal slit",
+      "p": 2,
+      "vg_dim": [
+        116,
+        208,
+        92
+      ],
+      "vg_betti": [
+        1,
+        1,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        16,
+        28,
+        11
+      ],
+      "q_betti": [
+        0,
+        1,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 7.831233027456948e-16
+    },
+    {
+      "label": "8x8 tilted 45-deg internal slit",
+      "p": 3,
+      "vg_dim": [
+        140,
+        256,
+        116
+      ],
+      "vg_betti": [
+        1,
+        1,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        19,
+        36,
+        16
+      ],
+      "q_betti": [
+        0,
+        1,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 6.169958921717089e-16
+    },
+    {
+      "label": "8x5 two parallel internal slits (b1=2)",
+      "p": 1,
+      "vg_dim": [
+        66,
+        115,
+        48
+      ],
+      "vg_betti": [
+        1,
+        2,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        12,
+        22,
+        8
+      ],
+      "q_betti": [
+        0,
+        2,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 4.171754632267796e-16
+    },
+    {
+      "label": "8x5 two parallel internal slits (b1=2)",
+      "p": 2,
+      "vg_dim": [
+        82,
+        149,
+        66
+      ],
+      "vg_betti": [
+        1,
+        2,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        12,
+        26,
+        12
+      ],
+      "q_betti": [
+        0,
+        2,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 5.933914339770911e-16
+    },
+    {
+      "label": "8x5 two parallel internal slits (b1=2)",
+      "p": 3,
+      "vg_dim": [
+        96,
+        179,
+        82
+      ],
+      "vg_betti": [
+        1,
+        2,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        8,
+        22,
+        12
+      ],
+      "q_betti": [
+        0,
+        2,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 3.651726056113033e-16
+    },
+    {
+      "label": "8x8 curved circular-arc internal slit",
+      "p": 1,
+      "vg_dim": [
+        101,
+        178,
+        77
+      ],
+      "vg_betti": [
+        1,
+        1,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        20,
+        34,
+        13
+      ],
+      "q_betti": [
+        0,
+        1,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 5.017619140485575e-16
+    },
+    {
+      "label": "8x8 curved circular-arc internal slit",
+      "p": 2,
+      "vg_dim": [
+        127,
+        228,
+        101
+      ],
+      "vg_betti": [
+        1,
+        1,
+        0
+      ],
+      "sb_betti": [
+        1,
+        0,
+        0
+      ],
+      "q_dim": [
+        27,
+        48,
+        20
+      ],
+      "q_betti": [
+        0,
+        1,
+        0
+      ],
+      "iota_comm_0": 0.0,
+      "iota_comm_1": 0.0,
+      "dq_complex_res": 5.284467777672628e-16
+    }
+  ],
+  "h2_onesided": [
+    {
+      "p": 1,
+      "bad_betti": [
+        1,
+        0
+      ],
+      "good_betti": [
+        1,
+        0
+      ],
+      "good_complex_res": 4.7580986769649576e-17
+    },
+    {
+      "p": 2,
+      "bad_betti": [
+        1,
+        1
+      ],
+      "good_betti": [
+        1,
+        0
+      ],
+      "good_complex_res": 3.4559156925501553e-15
+    }
+  ],
+  "tip_distance_sharing": [
+    {
+      "p": 1,
+      "d": 1,
+      "cx": 5,
+      "v1x_shared": 0,
+      "v1x_total_per_side": 2,
+      "v1y_shared": 1,
+      "v1y_total_per_side": 2,
+      "total_shared": 1
+    },
+    {
+      "p": 1,
+      "d": 2,
+      "cx": 4,
+      "v1x_shared": 0,
+      "v1x_total_per_side": 2,
+      "v1y_shared": 0,
+      "v1y_total_per_side": 2,
+      "total_shared": 0
+    },
+    {
+      "p": 1,
+      "d": 3,
+      "cx": 3,
+      "v1x_shared": 0,
+      "v1x_total_per_side": 2,
+      "v1y_shared": 0,
+      "v1y_total_per_side": 2,
+      "total_shared": 0
+    },
+    {
+      "p": 1,
+      "d": 4,
+      "cx": 2,
+      "v1x_shared": 0,
+      "v1x_total_per_side": 2,
+      "v1y_shared": 0,
+      "v1y_total_per_side": 2,
+      "total_shared": 0
+    },
+    {
+      "p": 2,
+      "d": 1,
+      "cx": 5,
+      "v1x_shared": 3,
+      "v1x_total_per_side": 6,
+      "v1y_shared": 4,
+      "v1y_total_per_side": 6,
+      "total_shared": 7
+    },
+    {
+      "p": 2,
+      "d": 2,
+      "cx": 4,
+      "v1x_shared": 0,
+      "v1x_total_per_side": 6,
+      "v1y_shared": 2,
+      "v1y_total_per_side": 6,
+      "total_shared": 2
+    },
+    {
+      "p": 2,
+      "d": 3,
+      "cx": 3,
+      "v1x_shared": 0,
+      "v1x_total_per_side": 6,
+      "v1y_shared": 0,
+      "v1y_total_per_side": 6,
+      "total_shared": 0
+    },
+    {
+      "p": 2,
+      "d": 4,
+      "cx": 2,
+      "v1x_shared": 0,
+      "v1x_total_per_side": 6,
+      "v1y_shared": 0,
+      "v1y_total_per_side": 6,
+      "total_shared": 0
+    },
+    {
+      "p": 3,
+      "d": 1,
+      "cx": 5,
+      "v1x_shared": 8,
+      "v1x_total_per_side": 12,
+      "v1y_shared": 9,
+      "v1y_total_per_side": 12,
+      "total_shared": 17
+    },
+    {
+      "p": 3,
+      "d": 2,
+      "cx": 4,
+      "v1x_shared": 4,
+      "v1x_total_per_side": 12,
+      "v1y_shared": 6,
+      "v1y_total_per_side": 12,
+      "total_shared": 10
+    },
+    {
+      "p": 3,
+      "d": 3,
+      "cx": 3,
+      "v1x_shared": 0,
+      "v1x_total_per_side": 12,
+      "v1y_shared": 3,
+      "v1y_total_per_side": 12,
+      "total_shared": 3
+    },
+    {
+      "p": 3,
+      "d": 4,
+      "cx": 2,
+      "v1x_shared": 0,
+      "v1x_total_per_side": 12,
+      "v1y_shared": 0,
+      "v1y_total_per_side": 12,
+      "total_shared": 0
+    }
+  ],
+  "suite_3d": [
+    {
+      "label": "3D floating plate L=0",
+      "p": 1,
+      "L": 0,
+      "dims": [
+        148,
+        354,
+        280,
+        72
+      ],
+      "betti": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "res_10": 0.0,
+      "res_21": 0.0,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D through plate L=0",
+      "p": 1,
+      "L": 0,
+      "dims": [
+        110,
+        258,
+        196,
+        48
+      ],
+      "betti": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "expected_betti": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "res_10": 0.0,
+      "res_21": 0.0,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D floating plate L=0",
+      "p": 2,
+      "L": 0,
+      "dims": [
+        256,
+        640,
+        534,
+        148
+      ],
+      "betti": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "res_10": 0.0,
+      "res_21": 0.0,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D through plate L=0",
+      "p": 2,
+      "L": 0,
+      "dims": [
+        192,
+        484,
+        402,
+        110
+      ],
+      "betti": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "expected_betti": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "res_10": 0.0,
+      "res_21": 0.0,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D partial-baffle edge L=0",
+      "p": 1,
+      "L": 0,
+      "dims": [
+        189,
+        449,
+        351,
+        90
+      ],
+      "betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "res_10": 0.0,
+      "res_21": 0.0,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D partial-baffle BAD tip-collar x in [2,4], z in [2,4]",
+      "p": 1,
+      "L": 1,
+      "dims": [
+        243,
+        629,
+        543,
+        156
+      ],
+      "betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "res_10": 3.3306690738754696e-16,
+      "res_21": 1.1102230246251565e-16,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D partial-baffle VALID transverse-sep x in [1,4], z in [2,4]",
+      "p": 1,
+      "L": 1,
+      "dims": [
+        280,
+        739,
+        650,
+        190
+      ],
+      "betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "res_10": 3.3306690738754696e-16,
+      "res_21": 1.1102230246251565e-16,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D partial-baffle VALID one-sided y>0.37 x in [0,4], z in [2,4]",
+      "p": 1,
+      "L": 1,
+      "dims": [
+        293,
+        771,
+        679,
+        200
+      ],
+      "betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "res_10": 3.3306690738754696e-16,
+      "res_21": 2.220446049250313e-16,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D partial-baffle edge L=0",
+      "p": 2,
+      "L": 0,
+      "dims": [
+        328,
+        823,
+        685,
+        189
+      ],
+      "betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "res_10": 0.0,
+      "res_21": 0.0,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D partial-baffle BAD tip-collar x in [2,4], z in [2,4]",
+      "p": 2,
+      "L": 1,
+      "dims": [
+        358,
+        940,
+        827,
+        243
+      ],
+      "betti": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "res_10": 5.995204332975845e-15,
+      "res_21": 3.774758283725532e-15,
+      "exact_betti_match": false
+    },
+    {
+      "label": "3D partial-baffle VALID transverse-sep x in [1,4], z in [2,4]",
+      "p": 2,
+      "L": 1,
+      "dims": [
+        394,
+        1054,
+        941,
+        280
+      ],
+      "betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "res_10": 5.329070518200751e-15,
+      "res_21": 3.552713678800501e-15,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D partial-baffle VALID one-sided y>0.37 x in [0,4], z in [2,4]",
+      "p": 2,
+      "L": 1,
+      "dims": [
+        418,
+        1111,
+        987,
+        293
+      ],
+      "betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "res_10": 6.217248937900877e-15,
+      "res_21": 3.552713678800501e-15,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D corner-tip BAD [2,4]^2 (dist=1<p=2)",
+      "p": 2,
+      "L": 1,
+      "dims": [
+        310,
+        818,
+        725,
+        215
+      ],
+      "betti": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "res_10": 5.995204332975845e-15,
+      "res_21": 3.552713678800501e-15,
+      "exact_betti_match": false
+    },
+    {
+      "label": "3D corner-tip VALID [1,4]^2 (dist=2==p)",
+      "p": 2,
+      "L": 1,
+      "dims": [
+        402,
+        1103,
+        1010,
+        308
+      ],
+      "betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "res_10": 4.440892098500626e-15,
+      "res_21": 3.552713678800501e-15,
+      "exact_betti_match": true
+    },
+    {
+      "label": "3D floating plate L=1 (U1=[1,4]x[0,2]x[1,4])",
+      "p": 1,
+      "L": 1,
+      "dims": [
+        276,
+        746,
+        670,
+        198
+      ],
+      "betti": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "expected_betti": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "res_10": 4.440892098500626e-16,
+      "res_21": 0.0,
+      "exact_betti_match": true
+    }
+  ],
+  "commuting_projector": [
+    {
+      "p": 1,
+      "n": 8,
+      "proj0_err": 1.3322676295501878e-15,
+      "proj1_err": 1.7763568394002505e-15,
+      "comm2d_d0": 6.439293542825908e-15,
+      "comm2d_d1": 1.3322676295501878e-14,
+      "norm0": 2.0000000000000004,
+      "norm1": 1.125462867742276,
+      "unsplit_leak": 0,
+      "seam_agree": 0.0
+    },
+    {
+      "p": 1,
+      "n": 16,
+      "proj0_err": 1.7763568394002505e-15,
+      "proj1_err": 5.773159728050814e-15,
+      "comm2d_d0": 1.0824674490095276e-14,
+      "comm2d_d1": 2.398081733190338e-14,
+      "norm0": 2.0000000000000004,
+      "norm1": 1.125462867742276,
+      "unsplit_leak": 0,
+      "seam_agree": 0.0
+    },
+    {
+      "p": 2,
+      "n": 8,
+      "proj0_err": 5.329070518200751e-15,
+      "proj1_err": 7.105427357601002e-15,
+      "comm2d_d0": 6.650235917504688e-14,
+      "comm2d_d1": 7.993605777301127e-14,
+      "norm0": 4.582575694955853,
+      "norm1": 2.3421601750764793,
+      "unsplit_leak": 0,
+      "seam_agree": 0.0
+    },
+    {
+      "p": 2,
+      "n": 16,
+      "proj0_err": 5.773159728050814e-15,
+      "proj1_err": 1.7430501486614958e-14,
+      "comm2d_d0": 1.376676550535194e-13,
+      "comm2d_d1": 1.4344081478157023e-13,
+      "norm0": 4.582575694955852,
+      "norm1": 2.3421601750764793,
+      "unsplit_leak": 0,
+      "seam_agree": 0.0
+    },
+    {
+      "p": 3,
+      "n": 8,
+      "proj0_err": 2.0605739337042905e-13,
+      "proj1_err": 1.1546319456101628e-13,
+      "comm2d_d0": 5.435651928564766e-13,
+      "comm2d_d1": 8.36886115962443e-13,
+      "norm0": 24.000000000000586,
+      "norm1": 5.477225575051595,
+      "unsplit_leak": 0,
+      "seam_agree": 0.0
+    },
+    {
+      "p": 3,
+      "n": 16,
+      "proj0_err": 1.1612932837579137e-13,
+      "proj1_err": 1.6697754290362354e-13,
+      "comm2d_d0": 2.140954080687152e-12,
+      "comm2d_d1": 3.0158098240917752e-12,
+      "norm0": 24.000000000000238,
+      "norm1": 5.4772255750516745,
+      "unsplit_leak": 0,
+      "seam_agree": 0.0
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "run_key": "0cbd32ba3d53eec14af29d1ccd86c589e076613c27d4817e5a018c2a4e893bec",
+  "case_id": "bench1_tip_distance_v1_sharing",
+  "params": {
+    "nx": 12,
+    "ny": 4,
+    "cx_tip": 6,
+    "degrees": [
+      1,
+      2,
+      3
+    ]
+  },
+  "metrics": {
+    "p1_d1_shared": 1,
+    "p1_d2_shared": 0,
+    "p1_d3_shared": 0,
+    "p1_d4_shared": 0,
+    "p2_d1_shared": 7,
+    "p2_d2_shared": 2,
+    "p2_d3_shared": 0,
+    "p2_d4_shared": 0,
+    "p3_d1_shared": 17,
+    "p3_d2_shared": 10,
+    "p3_d3_shared": 3,
+    "p3_d4_shared": 0
+  }
+}

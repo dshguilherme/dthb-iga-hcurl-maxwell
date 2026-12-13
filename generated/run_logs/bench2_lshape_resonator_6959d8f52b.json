@@ -1,0 +1,19 @@
+{
+  "run_key": "6959d8f52bfe6421a1d6e396f0e643981e813b67d2c9d6f506cd04d68eb3caaf",
+  "case_id": "bench2_lshape_resonator",
+  "params": {
+    "gamma_T": 15.0,
+    "gamma_c": 0.05,
+    "beta_M": 0.01,
+    "gamma_0": 0.01,
+    "gamma_p": 50.0,
+    "gamma_s": 50000.0
+  },
+  "metrics": {
+    "shifted_p2_n48_w1": 1.466847125756085,
+    "shifted_p2_n48_err1": 0.005946441087547368,
+    "odd_p2_n31_w1": 1.400391473007343,
+    "odd_p2_n31_err1": 0.0509821349678392,
+    "max_spur": 0
+  }
+}

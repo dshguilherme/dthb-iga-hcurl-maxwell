@@ -1,0 +1,13 @@
+{
+  "run_key": "2eaf41424256de585770df5dfe00b11751dc49a1a6d60a770160a2a2fbc9476c",
+  "case_id": "bench1_3d_multilevel_complex",
+  "params": {
+    "cases": 15
+  },
+  "metrics": {
+    "valid_exact_count": 12,
+    "valid_total_count": 12,
+    "bad_p2_b1_or_b2_nonzero": 2,
+    "max_res": 6.217248937900877e-15
+  }
+}

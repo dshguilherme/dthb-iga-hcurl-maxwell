@@ -1,0 +1,18 @@
+{
+  "run_key": "be246d98a076611ec7fdce02fbe21faa700284c2a1b140804b5791face8c16ac",
+  "case_id": "bench3_hanging_face_3d",
+  "params": {
+    "degrees": [
+      1,
+      2,
+      3
+    ]
+  },
+  "metrics": {
+    "p3_union_km2_eps1e8": 81929.84695233105,
+    "p3_single_km2_eps1e8": 10029765313.758907,
+    "p3_union_km3_eps1e8": 81928.62197985218,
+    "mu_unweighted_ratio": 8.502045936569157,
+    "mu_subgraph_ratio": 0.0
+  }
+}

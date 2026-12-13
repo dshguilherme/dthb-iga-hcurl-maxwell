@@ -1,0 +1,23 @@
+{
+  "run_key": "084dfe5fb11ac1b812545f1ccccefcd47913fce336c1715a229afdccc8a021fc",
+  "case_id": "bench2_coaxial_annulus",
+  "params": {
+    "R_in": 0.18,
+    "R_out": 0.42,
+    "gamma_T": 15.0,
+    "gamma_c": 0.05,
+    "beta_M": 0.01,
+    "gamma_0": 0.01,
+    "gamma_p": 50.0,
+    "gamma_s": 50000.0
+  },
+  "metrics": {
+    "p2_n32_tem": 0.03651237789408418,
+    "p2_n32_tem_rate": 3.1933400098444924,
+    "p2_n32_te1_err": 0.009634550450387247,
+    "p2_n32_te1_rate": 2.9123336409452403,
+    "p2_n32_grad2": 424.7417819333838,
+    "p2_n32_dual_zeros": 696,
+    "p2_n32_dual_expected": 696
+  }
+}

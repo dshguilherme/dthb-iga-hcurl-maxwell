@@ -1,0 +1,25 @@
+{
+  "run_key": "1bd104aac3d09f1637f6d4cf0ef2876cbe5a4f73da5938e680e786505797dd86",
+  "case_id": "bench2_baffled_cavity",
+  "params": {
+    "x_tip": 0.55,
+    "y_baf": 0.523,
+    "gamma_T": 15.0,
+    "gamma_c": 0.05,
+    "beta_M": 0.01,
+    "gamma_0": 0.01,
+    "gamma_p": 50.0,
+    "gamma_s": 50000.0
+  },
+  "metrics": {
+    "p2_n32_w1": 3.3027460706739356,
+    "p2_n32_w2": 9.869606940568662,
+    "p2_n32_dual_w1": 3.9738234877611225,
+    "n16_split_w1": 3.1176448501762275,
+    "n16_no_sing_w1": 3.4353362369053806,
+    "n24_split_w1": 3.3237355111407014,
+    "n24_no_sing_w1": 9.869613573703084,
+    "n24_alpha0_c0_zeros": 585,
+    "max_spur": 0
+  }
+}

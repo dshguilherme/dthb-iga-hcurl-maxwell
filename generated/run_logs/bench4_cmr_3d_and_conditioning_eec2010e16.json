@@ -1,0 +1,16 @@
+{
+  "run_key": "eec2010e1622861bdffc72d63d20f18cc35e8d163be0bb94b3627871fc9c4635",
+  "case_id": "bench4_cmr_3d_and_conditioning",
+  "params": {
+    "max_eps_inv": 1000000.0
+  },
+  "metrics": {
+    "ring_772_old_comm": 0.030984273643229195,
+    "ring_772_repaired_comm": 5.083045095943817e-12,
+    "ring_772_repaired_poly": 2.3852539979021055e-11,
+    "cond_p2_n10_eps1e6_raw": 2.3535169406815804e+30,
+    "cond_p2_n10_eps1e6_cc": 24999.275974375963,
+    "cond_p2_n10_eps1e6_cc_h2": 249.99275974375965,
+    "cond_p2_n10_eps1e6_bd": 24999.275974375963
+  }
+}

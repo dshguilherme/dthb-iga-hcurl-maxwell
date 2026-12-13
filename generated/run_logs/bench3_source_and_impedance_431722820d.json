@@ -1,0 +1,19 @@
+{
+  "run_key": "431722820d4f38441b8e48e06caaa14e28c0fdc256a43b22eba2d272d57ead68",
+  "case_id": "bench3_source_and_impedance",
+  "params": {
+    "omega2_test": 10.0,
+    "omega_imp": 3.5,
+    "eta": 1.0
+  },
+  "metrics": {
+    "n20_beta_sf_10": 0.021507487894846827,
+    "n20_beta_sf_worst": 4.019839941978594e-13,
+    "n20_err_mixed_10": 0.013324647342286302,
+    "n20_err_mixed_spur": 0.013324756288042956,
+    "n20_err_eddy": 0.013621808270677388,
+    "coax_imp_p2_n20_err": 0.0049094108101100185,
+    "coax_imp_p2_n20_rate": 2.098325509647739,
+    "coax_imp_p2_n20_broken_err": 0.017251139584604024
+  }
+}

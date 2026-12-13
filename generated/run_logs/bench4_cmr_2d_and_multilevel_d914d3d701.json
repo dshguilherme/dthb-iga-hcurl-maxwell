@@ -1,0 +1,17 @@
+{
+  "run_key": "d914d3d7013fca78fc4691e61a7e3d98c7dcc7a9a03216cf99809a731a5ea46d",
+  "case_id": "bench4_cmr_2d_and_multilevel",
+  "params": {
+    "cases": 12
+  },
+  "metrics": {
+    "unotch_p1_bd_comm": 0.8188364351561843,
+    "unotch_p1_cc_comm": 4.052314039881821e-15,
+    "circle_p2_r25_cc_comm": 0.0539092127372337,
+    "circle_p2_r25_bd_comm": 0.05496296354521013,
+    "l1_p2_cross_dms_max": 0.0,
+    "l1_p2_cross_cc_comm": 5.995204332975845e-14,
+    "pocket_p1_h2": 1,
+    "pocket_p1_bd_comm": 0.9666666666666668
+  }
+}

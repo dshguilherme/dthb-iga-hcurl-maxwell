@@ -1,0 +1,31 @@
+{
+  "run_key": "ad69687c1514d95a632048b54965d7b72e89607b8a417a29a5bc09d284ce432a",
+  "case_id": "bench5_3d_dual_h_baffled",
+  "params": {
+    "y_full": 0.5,
+    "y_partial": 0.523,
+    "y_sliver": 0.5005,
+    "gamma_c": 0.05,
+    "beta_M": 0.01
+  },
+  "metrics": {
+    "full_p2_div_leak": 0.0,
+    "full_p2_unsplit_leak": 0.11241611291097942,
+    "full_p2_div_w1": 19.819087129883904,
+    "part_p1_664_zeros": 274,
+    "part_p1_664_expected": 274,
+    "part_p1_664_w1": 15.058209724067112,
+    "part_p2_663_zeros": 364,
+    "part_p2_663_expected": 364,
+    "part_p2_663_w1": 15.408329823881814,
+    "part_p2_663_w2": 19.82916115313359,
+    "part_2d_32_w1": 4.3067611874436675,
+    "part_3d_ref_w1": 14.176365588533026,
+    "sliver_cond_raw": 2.3657412363687612e+16,
+    "sliver_cond_stab": 34283.158333158644,
+    "sliver_stab_w1": 16.22071371702023,
+    "ml_l1_p1_zeros": 138,
+    "ml_l1_p1_expected": 138,
+    "ml_l1_p1_w1": 15.36735347352666
+  }
+}

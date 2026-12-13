@@ -1,0 +1,21 @@
+{
+  "run_key": "4da5633b9dbdee7bab83136aa3131a74637c7a0d74e69a12d2f6336109121f44",
+  "case_id": "bench1_sheet_glued_projector",
+  "params": {
+    "degrees": [
+      1,
+      2,
+      3
+    ],
+    "ns": [
+      8,
+      16
+    ]
+  },
+  "metrics": {
+    "max_proj0_err": 2.0605739337042905e-13,
+    "max_proj1_err": 1.6697754290362354e-13,
+    "max_comm_d0": 2.140954080687152e-12,
+    "max_comm_d1": 3.0158098240917752e-12
+  }
+}
